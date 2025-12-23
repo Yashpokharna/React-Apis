@@ -19,6 +19,7 @@
   display: flex;
   flex-direction: column;
   align-items: center;
+  
   justify-content: center;
   font-size: calc(10px + 2vmin);
   color: white;
@@ -35,4 +36,27 @@
   to {
     transform: rotate(360deg);
   }
+}
+
+.post-card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 16px;
+  margin: 16px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-transform: capitalize;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.refresh-button {
+  padding: 10px 20px;
+  font-size: 16px;
+  margin: 20px;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  background-color: #eab4f7;
+  color: white;
+  transition: background-color 0.3s ease;
 }
